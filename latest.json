@@ -4,12 +4,12 @@
   "version": "1.0.0",
   "tagName": "v1.0.0",
   "prerelease": false,
-  "publishedAt": "2026-12-03T00:00:00Z",
-  "repository": "",
-  "releaseUrl": "",
-  "releasesIndexUrl": "",
-  "checksumsUrl": "",
-  "releaseNotes": "初始版本模板：推送 Git 标签（例如 git tag v1.0.0 && git push origin v1.0.0）后，GitHub Actions 将自动编译 x64/x86 安装包并刷新本页面的下载直链与 SHA256 校验值。",
+  "publishedAt": "2026-12-03T16:14:54Z",
+  "repository": "sesimilar/pharmacy-pos-releases",
+  "releaseUrl": "https://github.com/sesimilar/pharmacy-pos-releases/releases/tag/v1.0.0",
+  "releasesIndexUrl": "https://github.com/sesimilar/pharmacy-pos-releases/releases",
+  "checksumsUrl": "https://github.com/sesimilar/pharmacy-pos-releases/releases/download/v1.0.0/SHA256SUMS.txt",
+  "releaseNotes": "康民大药房收款系统 v1.0.0 正式发布：包含 Windows 64位 (x64) 与 32位 (x86) 安装版及绿色免安装版，内置 .NET 8 运行环境，无需额外配置。",
   "downloads": [
     {
       "id": "win-x64-setup",
@@ -19,10 +19,10 @@
       "formatLabel": "图形化安装版 (.exe)",
       "recommended": true,
       "fileName": "PharmacyPos-v1.0.0-win-x64-setup.exe",
-      "sizeBytes": 0,
-      "sizeMB": 0,
-      "sha256": "",
-      "url": "#",
+      "sizeBytes": 66867712,
+      "sizeMB": 63.77,
+      "sha256": "c09978966c7ac3e129b8e7e03e7fd30bb25f09f3a4654b3ccd288638272d85b5",
+      "url": "https://github.com/sesimilar/pharmacy-pos-releases/releases/download/v1.0.0/PharmacyPos-v1.0.0-win-x64-setup.exe",
       "mirrorUrl": ""
     },
     {
@@ -33,10 +33,10 @@
       "formatLabel": "绿色免安装版 (.zip)",
       "recommended": false,
       "fileName": "PharmacyPos-v1.0.0-win-x64-portable.zip",
-      "sizeBytes": 0,
-      "sizeMB": 0,
-      "sha256": "",
-      "url": "#",
+      "sizeBytes": 66837794,
+      "sizeMB": 63.74,
+      "sha256": "ad452818c0c63029591142252a02b131fc00adaa87afd164a5dc530c84e9dfbe",
+      "url": "https://github.com/sesimilar/pharmacy-pos-releases/releases/download/v1.0.0/PharmacyPos-v1.0.0-win-x64-portable.zip",
       "mirrorUrl": ""
     },
     {
@@ -47,10 +47,10 @@
       "formatLabel": "图形化安装版 (.exe)",
       "recommended": false,
       "fileName": "PharmacyPos-v1.0.0-win-x86-setup.exe",
-      "sizeBytes": 0,
-      "sizeMB": 0,
-      "sha256": "",
-      "url": "#",
+      "sizeBytes": 61121024,
+      "sizeMB": 58.29,
+      "sha256": "072cf2ebe3fdc1f3b7c612b49b75c780c0b000d36e42c80b5112b1adfe25ebcd",
+      "url": "https://github.com/sesimilar/pharmacy-pos-releases/releases/download/v1.0.0/PharmacyPos-v1.0.0-win-x86-setup.exe",
       "mirrorUrl": ""
     },
     {
@@ -61,10 +61,10 @@
       "formatLabel": "绿色免安装版 (.zip)",
       "recommended": false,
       "fileName": "PharmacyPos-v1.0.0-win-x86-portable.zip",
-      "sizeBytes": 0,
-      "sizeMB": 0,
-      "sha256": "",
-      "url": "#",
+      "sizeBytes": 61090443,
+      "sizeMB": 58.26,
+      "sha256": "b2563da5896ad00fec351d9213867d79019734fee755dda3249652ff08dcd51a",
+      "url": "https://github.com/sesimilar/pharmacy-pos-releases/releases/download/v1.0.0/PharmacyPos-v1.0.0-win-x86-portable.zip",
       "mirrorUrl": ""
     }
   ]
