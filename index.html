@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>康民大药房收款系统 - Windows 客户端官方下载</title>
+  <meta name="description" content="康民大药房收款系统 Windows 10 / Windows 11 客户端官方下载，提供 x64 与 x86 图形化安装版 (.exe) 及绿色免安装版 (.zip)。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="brand-badge">Windows 10 / 11 桌面客户端 · 自动构建发布</div>
+      <h1 id="app-title">✚ 康民大药房收款系统</h1>
+      <p id="app-subtitle" class="hero-sub">内置完整 .NET 8 桌面运行环境，无需额外安装运行库、无需管理员权限，下载即可运行。</p>
+
+      <div class="release-meta" id="release-meta">
+        <span>当前版本：<strong id="version-badge">加载中...</strong></span>
+        <span class="dot">·</span>
+        <span>发布日期：<strong id="published-at">-</strong></span>
+        <span class="dot">·</span>
+        <span id="detected-env">正在识别系统架构...</span>
+      </div>
+
+      <div class="primary-cta" id="primary-cta">
+        <a id="primary-download-btn" class="btn btn-primary" href="#downloads">
+          <span class="btn-title" id="primary-btn-title">立即下载推荐版本</span>
+          <span class="btn-meta" id="primary-btn-meta">Windows 64位 (x64) · .exe 安装版</span>
+        </a>
+        <div class="cta-links">
+          <a href="#downloads" class="text-link">查看全部版本（x64 / x86 / exe / zip）</a>
+          <a id="checksums-link" href="#" class="text-link hidden" target="_blank" rel="noopener">下载 SHA256SUMS.txt</a>
+          <a id="all-releases-link" href="#" class="text-link hidden" target="_blank" rel="noopener">历史版本记录</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="downloads" class="section">
+      <div class="section-header">
+        <h2>全部 Windows 下载版本</h2>
+        <p>请根据目标电脑系统位数选择 <strong>64位 (x64)</strong> 或 <strong>32位 (x86)</strong>；安装版自动创建快捷方式与卸载入口，绿色版解压即用。</p>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="架构筛选">
+        <button class="tab active" data-filter="all" type="button">全部格式</button>
+        <button class="tab" data-filter="win-x64" type="button">仅看 64位 (x64)</button>
+        <button class="tab" data-filter="win-x86" type="button">仅看 32位 (x86)</button>
+        <button class="tab" data-filter="exe" type="button">仅看安装版 (.exe)</button>
+        <button class="tab" data-filter="zip" type="button">仅看绿色版 (.zip)</button>
+      </div>
+
+      <div id="download-grid" class="download-grid">
+        <div class="loading-box">正在读取最新版本信息...</div>
+      </div>
+    </section>
+
+    <section class="section two-col">
+      <div class="card">
+        <h3>本次版本更新说明</h3>
+        <div id="release-notes" class="release-notes">正在加载更新日志...</div>
+        <div class="notes-footer">
+          <a id="release-page-link" href="#" class="btn btn-outline hidden" target="_blank" rel="noopener">在 GitHub 查看完整 Release</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>安装与运行说明</h3>
+        <ul class="info-list">
+          <li><strong>支持系统</strong>：Windows 10（1607 及以上）与 Windows 11，自动适配高分屏（100%~200% DPI）及圆角标题栏。</li>
+          <li><strong>无需运行库</strong>：所有版本均采用自包含（Self-Contained）打包，目标电脑无需提前安装 .NET Runtime。</li>
+          <li><strong>安装版 (.exe)</strong>：默认安装到当前用户目录，无需 UAC 管理员弹窗；支持命令行静默部署 <code>/S /D=路径</code>。</li>
+          <li><strong>绿色免安装版 (.zip)</strong>：解压到任意目录后双击 <code>PharmacyPos.exe</code> 即可直接运行，适合 U 盘携带或内网分发。</li>
+          <li><strong>安全提示</strong>：若尚未配置商业代码签名证书，Windows SmartScreen 首次打开可能提示“Windows 已保护你的电脑”，点击「更多信息 → 仍要运行」即可，并建议核对下方 SHA256 校验值。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>康民大药房收款系统 · 由 GitHub Actions 自动构建、冒烟测试并发布</span>
+      <span id="footer-repo"></span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{
+  "appName": "康民大药房收款系统",
+  "subtitle": "Windows 10 / Windows 11 单机版客户端",
+  "version": "1.0.0",
+  "tagName": "v1.0.0",
+  "prerelease": false,
+  "publishedAt": "2026-12-03T00:00:00Z",
+  "repository": "",
+  "releaseUrl": "",
+  "releasesIndexUrl": "",
+  "checksumsUrl": "",
+  "releaseNotes": "初始版本模板：推送 Git 标签（例如 git tag v1.0.0 && git push origin v1.0.0）后，GitHub Actions 将自动编译 x64/x86 安装包并刷新本页面的下载直链与 SHA256 校验值。",
+  "downloads": [
+    {
+      "id": "win-x64-setup",
+      "arch": "win-x64",
+      "archLabel": "Windows 64位 (x64)",
+      "format": "exe",
+      "formatLabel": "图形化安装版 (.exe)",
+      "recommended": true,
+      "fileName": "PharmacyPos-v1.0.0-win-x64-setup.exe",
+      "sizeBytes": 0,
+      "sizeMB": 0,
+      "sha256": "",
+      "url": "#",
+      "mirrorUrl": ""
+    },
+    {
+      "id": "win-x64-portable",
+      "arch": "win-x64",
+      "archLabel": "Windows 64位 (x64)",
+      "format": "zip",
+      "formatLabel": "绿色免安装版 (.zip)",
+      "recommended": false,
+      "fileName": "PharmacyPos-v1.0.0-win-x64-portable.zip",
+      "sizeBytes": 0,
+      "sizeMB": 0,
+      "sha256": "",
+      "url": "#",
+      "mirrorUrl": ""
+    },
+    {
+      "id": "win-x86-setup",
+      "arch": "win-x86",
+      "archLabel": "Windows 32位 (x86)",
+      "format": "exe",
+      "formatLabel": "图形化安装版 (.exe)",
+      "recommended": false,
+      "fileName": "PharmacyPos-v1.0.0-win-x86-setup.exe",
+      "sizeBytes": 0,
+      "sizeMB": 0,
+      "sha256": "",
+      "url": "#",
+      "mirrorUrl": ""
+    },
+    {
+      "id": "win-x86-portable",
+      "arch": "win-x86",
+      "archLabel": "Windows 32位 (x86)",
+      "format": "zip",
+      "formatLabel": "绿色免安装版 (.zip)",
+      "recommended": false,
+      "fileName": "PharmacyPos-v1.0.0-win-x86-portable.zip",
+      "sizeBytes": 0,
+      "sizeMB": 0,
+      "sha256": "",
+      "url": "#",
+      "mirrorUrl": ""
+    }
+  ]
+}
